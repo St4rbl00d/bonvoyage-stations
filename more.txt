@@ -1,0 +1,34 @@
+# Broadcasts that our schedule (EiBi) does not have, or has with an older frequency. Same columns: kHz;UTC;days;country;station;language;to;site;persistence;first;last. Everything else is made by tools/make_shortwave.py.
+# "irr" in the days: comes and goes ("irrSa": on Saturdays). A site may also be a place of its own: @latitude,longitude,name
+# Each one was found in at least one guide of Tony Rogers' DX Guides (www.dxguides.info, editions of 21 and 28 December 2026), which say what listeners report as really on the air, and none is only a registration.
+7630;1500-1530;;CLA;Voice of Martyrs;M;FE;/UZB;1;;
+7630;2100-2130;;CLA;Voice of Martyrs;M;FE;/UZB;1;;
+6035;2200-2400;;CHN;Yunnan Radio Int.;M;CHN;kl;1;;
+17815;1630-1700;Su;USA;PanAmerican Broadc.;AH;EAf;/F-i;1;;
+15425;1600-1630;Su;ERI;Bayto Yiakl;TIG;EAf;/ROU-g;1;;
+15700;0000-2400;irr;DNK;World Music Radio;E;Eu;@56.46,10.04,Randers;1;;
+6040;0600-1800;irr;S;Kinna 6040;E;Eu;@57.51,12.69,Kinna;1;;
+6185;0000-2400;irrSa;FIN;Fyrryradio;FI;Eu;@63.10,21.62,Vaasa;1;;
+2368.5;0000-2400;irr;AUS;Symban World Radio;GR;AUS;@-33.97,150.81,Sydney;1;;
+9819;0000-2400;irr;B;Rádio Nove de Julho;P;B;@-23.55,-46.63,São Paulo;1;;
+# RAE from Buenos Aires and Kan from Jerusalem have no transmitters of their own any more: Radio Miami International sends them, and publishes when
+9455;0000-0100;Tu-Sa;ARG;RAE Argentina;J;NAm;/USA-o;1;;
+7570;0100-0200;Tu-Sa;ARG;RAE Argentina;S;NAm;/USA-o;1;;
+15770;1200-1300;Mo-Fr;ARG;RAE Argentina;I;Eu;/USA-o;1;;
+7730;1400-1430;Mo-Fr;ARG;RAE Argentina;E;NAm;/USA-o;1;;
+7730;1430-1500;Mo-Fr;ARG;RAE Argentina;F;NAm;/USA-o;1;;
+5850;2230-2300;Mo-Fr;ARG;RAE Argentina;E;NAm;/USA-o;1;;
+7570;2300-2330;Mo-Fr;ARG;RAE Argentina;P;WNA;/USA-o;1;;
+9955;2330-2400;Mo-Fr;ARG;RAE Argentina;P;SAm;/USA-o;1;;
+5050;0030-0100;We-Sa;ISR;Kan, Israel;E;NAm;/USA-o;1;;
+7730;0500-0600;;ISR;Kan, Israel;E;CAm;/USA-o;1;;
+7780;0500-0600;;ISR;Kan, Israel;E;CAm;/USA-o;1;;
+5850;0500-0600;Mo-Sa;ISR;Kan, Israel;E;NAm;/USA-o;1;;
+5850;0900-0930;;ISR;Kan, Israel;E;NAm;/USA-o;1;;
+9395;0900-0930;;ISR;Kan, Israel;E;NAm;/USA-o;1;;
+9395;1500-1530;Su-Fr;ISR;Kan, Israel;E;NAm;/USA-o;1;;
+9395;1800-1900;;ISR;Kan, Israel;E;NAm;/USA-o;1;;
+# Registered day and night, and its carrier was there at 03:43 on 31 December 2026 (tools/air.py); the schedule ends it at 23:05
+5895;2305-0559;;NOR;Radio Northern Star;NO;NEu;be;2;;
+# One show by the sound people of Channel 292 through Armenia: https://www.smradio-dessau.de/
+11570;1400-1500;12Feb;D;SM Radio Dessau;D;Eu;/ARM;6;1202;1202
